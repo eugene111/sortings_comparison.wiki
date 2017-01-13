@@ -6,13 +6,13 @@ To add new sorting algorithm necessary:
 
 1. To implement the following interface:
 
-    package sort.sort_types;
+`    package sort.sort_types;`
 
-    public interface ISortType {
+    `public interface ISortType {`
 
-	 public int[] sort(int[] arr);
+	 `public int[] sort(int[] arr);`
 
-    }
+    `}`
 
 2. To add a button into mvc.views.View.java like this:
           
