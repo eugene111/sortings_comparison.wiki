@@ -6,22 +6,22 @@ To add new sorting algorithm necessary:
 
 1. To implement the following interface:
 
-`    package sort.sort_types;`
+    package sort.sort_types;
 
-    `public interface ISortType {`
+    public interface ISortType {
 
-	 `public int[] sort(int[] arr);`
+	 public int[] sort(int[] arr);
 
-    `}`
+    }
 
 2. To add a button into mvc.views.View.java like this:
           
-`        private JButton newBtn;`
-        `...`
-        `newBtn= new JButton("New Algorithms");   `
-        `c.gridx = 0;`
-        `c.gridy = 9;`
-        `frame.add(newBtn, c);`
+        private JButton newBtn;
+         ...
+        newBtn= new JButton("New Algorithms");   
+        c.gridx = 0;
+        c.gridy = 9;
+        frame.add(newBtn, c);
          ...
          public JButton getNewBtn(){
               return newBtn;
@@ -42,16 +42,15 @@ To add new sorting algorithm necessary:
 	}
 
 4. To add **ActionListener** into mvc.controllers.Controller.java like this:
-`private ActionListener newBtnActionListener;
+private ActionListener newBtnActionListener;
 
 ....
     	newBtnActionListener= new ActionListener() {
             public void actionPerformed(ActionEvent actionEvent) {  
-            	SortingData sortData = **model.sortViaNewAlgoritmSort();**
+            	SortingData sortData = model.sortViaNewAlgoritmSort();
 
 		view.setOutput(sortData.getStrArr());
 		view.setReportOutputField("Duration (ms): " + sortData.getPeriod());
             }
     	};                
-    	**view.getNewBtn().addActionListener(newBtnActionListener); **
-`
+    	view.getNewBtn().addActionListener(newBtnActionListener); 
