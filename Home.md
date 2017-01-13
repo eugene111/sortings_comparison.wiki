@@ -41,11 +41,10 @@ To add new sorting algorithm necessary:
 		return sortViaX(newAlgorithmType);
 	}
 
-4. To add **ActionListener** into mvc.controllers.Controller.java like this:
-private ActionListener newBtnActionListener;
+4. To add **ActionListener** into **mvc.controllers.Controller.java** like this:
 
+        private ActionListener newBtnActionListener;
         ....
-
     	newBtnActionListener= new ActionListener() {
 
             public void actionPerformed(ActionEvent actionEvent) {  
