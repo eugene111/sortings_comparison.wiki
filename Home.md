@@ -6,16 +6,16 @@ To add new sorting algorithm necessary:
 
 1. To implement the following interface (sort.sort_types.ISortType):
 
-    ...
-    public interface ISortType {
-	 public int[] sort(int[] arr);
-    }
-    ...
+        ...
+        public interface ISortType {
+	    public int[] sort(int[] arr);
+        }
+        ...
 
 2. To add a button into mvc.views.View.java like this:
           
         private JButton newBtn;
-         ...
+        ...
         newBtn= new JButton("New Algorithms");   
         c.gridx = 0;
         c.gridy = 9;
