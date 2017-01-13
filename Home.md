@@ -8,7 +8,7 @@ To add new sorting algorithm necessary:
 
         ...
         public interface ISortType {
-	    public int[] sort(int[] arr);
+	         public int[] sort(int[] arr);
         }
         ...
 
