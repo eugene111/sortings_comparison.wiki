@@ -1,2 +1,3 @@
-Short Description.
-![---](http://i12.pixs.ru/storage/4/4/5/50000png_8173161_24755445.png)
+It allows to compare performance of sorting algorithms.
+![Comparison of algorithms](http://i12.pixs.ru/storage/5/9/5/200000comp_2287818_24755595.png)
+
