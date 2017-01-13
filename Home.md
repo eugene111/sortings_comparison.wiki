@@ -4,15 +4,11 @@
 
 To add new sorting algorithm necessary:
 
-1. To implement the following interface:
+1. To implement the following interface (sort.sort_types.ISortType):
 
     ...
-    package sort.sort_types;
-
     public interface ISortType {
-
 	 public int[] sort(int[] arr);
-
     }
     ...
 
