@@ -44,9 +44,12 @@ To add new sorting algorithm necessary:
 4. To add **ActionListener** into mvc.controllers.Controller.java like this:
 private ActionListener newBtnActionListener;
 
-....
+        ....
+
     	newBtnActionListener= new ActionListener() {
+
             public void actionPerformed(ActionEvent actionEvent) {  
+
             	SortingData sortData = model.sortViaNewAlgoritmSort();
 
 		view.setOutput(sortData.getStrArr());
