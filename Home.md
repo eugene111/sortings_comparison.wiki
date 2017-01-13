@@ -49,8 +49,8 @@ To add new sorting algorithm necessary:
 
             	SortingData sortData = model.sortViaNewAlgoritmSort();
 
-		view.setOutput(sortData.getStrArr());
-		view.setReportOutputField("Duration (ms): " + sortData.getPeriod());
+		    view.setOutput(sortData.getStrArr());
+		    view.setReportOutputField("Duration (ms): " + sortData.getPeriod());
             }
     	};                
     	view.getNewBtn().addActionListener(newBtnActionListener); 
